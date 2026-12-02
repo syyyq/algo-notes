@@ -1,4 +1,4 @@
-#include <iostream>
+ï»¿#include <iostream>
 #include <vector>
 
 constexpr  int N = 1e5 + 10;
@@ -13,7 +13,7 @@ int main()
         if (op == 1)
         {
             int k; std::cin >> k;
-            //´Ó1ÏÂ±ê¿ªÊ¼£¬ÄÜ´æsize - 1¸ö£»
+            //ä»Ž1ä¸‹æ ‡å¼€å§‹ï¼Œèƒ½å­˜size - 1ä¸ªï¼›
             if (a[i].size() <= j)
             {
                 a[i].resize(j + 1);
